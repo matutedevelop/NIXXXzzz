@@ -20,6 +20,8 @@
   programs.hyprland.package = inputs.hyperland.packages.${pkgs.system}.hyprland;
 
 
+# upower
+services.upower.enable = true;
 
 
   # greetd
@@ -189,16 +191,16 @@
   };
 
 
-  services.hermes-agent = {
-    enable = true;
-    settings.model = {
-      default = "ollama/gemma4:26b_full";
-      # o "ollama/qwen3:32b"
-      # o "ollama/llama3.3:70b"
-    };
-    #environmentFiles = [ config.sops.secrets."hermes-env".path ];
-    addToSystemPackages = true;
-  };
+  # services.hermes-agent = {
+  #   enable = true;
+  #   settings.model = {
+  #     default = "ollama/gemma4:26b_full";
+  #     # o "ollama/qwen3:32b"
+  #     # o "ollama/llama3.3:70b"
+  #   };
+  #   #environmentFiles = [ config.sops.secrets."hermes-env".path ];
+  #   addToSystemPackages = true;
+  # };
 
 
 

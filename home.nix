@@ -355,6 +355,10 @@ in
     ".config/waypaper/config.ini".source = configs/Wallpapers/waypaper/config.ini;
 
 
+    # quickshell
+    ".config/quickshell".source = configs/quickshell;
+
+
   };
 
 

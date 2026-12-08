@@ -24,11 +24,6 @@
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
-
-
-
-
-
     };
 
     # Spicetify
@@ -43,13 +38,24 @@
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
 
 
-   llm-agents.url = "github:numtide/llm-agents.nix";
+    llm-agents.url = "github:numtide/llm-agents.nix";
 
-    hermes-agent.url = "github:NousResearch/hermes-agent";
+    #hermes-agent.url = "github:NousResearch/hermes-agent";
+
+
+    # quickshell
+    quickshell = {
+      # add ?ref=<tag> to track a tag
+      url = "git+https://git.outfoxxed.me/outfoxxed/quickshell";
+
+      # THIS IS IMPORTANT
+      # Mismatched system dependencies will lead to crashes and other issues.
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
   };
 
-  outputs = { self, nixpkgs, nixos-hardware, hermes-agent, ... }@inputs: {
+  outputs = { self, nixpkgs, nixos-hardware, ... }@inputs: {
     # use "nixos", or your hostname as the name of the configuration
     # it's a better practice than "default" shown in the video
     nixosConfigurations.arroio = nixpkgs.lib.nixosSystem {
@@ -59,7 +65,7 @@
         ./configuration.nix
         inputs.home-manager.nixosModules.home-manager
         nixos-hardware.nixosModules.lenovo-legion-16iax10h
-        hermes-agent.nixosModules.default
+        #hermes-agent.nixosModules.default
 
         {
           nixpkgs.config.allowUnfree = true;

@@ -90,6 +90,7 @@ with pkgs;
 
   # Desktop
   waybar
+  inputs.quickshell.packages.x86_64-linux.default
   swaynotificationcenter
   libnotify
   fastfetch
@@ -101,6 +102,15 @@ with pkgs;
   davinci-resolve
   libreoffice-fresh
   matugen
+
+# quickshell rice dependencies
+awww
+  cava
+  grim
+  
+
+  # Minecraft
+  prismlauncher
 
   #lenovo-legion
   liquidctl
@@ -122,7 +132,7 @@ with pkgs;
   rofi-power-menu
   rofi-bluetooth
   rofi-network-manager
-  tint
+  # tint
   pandoc
   wlrctl
   pulseaudioFull
@@ -133,6 +143,7 @@ with pkgs;
   xclip
   #cliphist
   wl-clipboard
+  jq
   #open-webui
   # gnuplot
   obs-studio
@@ -219,7 +230,7 @@ with pkgs;
     patsy
     unidecode
     # torch
- #torchWithCuda
+    #torchWithCuda
     #torch-bin
     yfinance
     jax
