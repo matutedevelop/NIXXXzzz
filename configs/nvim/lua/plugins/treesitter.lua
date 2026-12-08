@@ -6,7 +6,7 @@ return  {
     config = function()
         local config = require("nvim-treesitter.configs")
         config.setup({
-        ensure_installed = {"lua","python","c","html","rust","go","haskell","r","java","typst","matlab"},
+        ensure_installed = {"lua","python","c","html","rust","go","haskell","r","typst"},
         highlight = { enable = true },
         indent = { enable = true},
         })

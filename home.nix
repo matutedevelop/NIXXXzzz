@@ -318,6 +318,9 @@ in
     ".config/zathura".source = ./configs/zathura;
 
 
+    ".config/sioyek".source = ./configs/sioyek;
+
+
     # Nix conf
     ".config/nix/nix.conf".source = ./configs/nix/nix.conf;
 

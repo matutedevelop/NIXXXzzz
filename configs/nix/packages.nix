@@ -149,6 +149,7 @@ with pkgs;
   #Knowledge
 
   zathura
+  sioyek
   obsidian
   typst
   anki-bin
@@ -185,7 +186,6 @@ with pkgs;
     marimo
     ruff
 
-    unidecode
     nltk
     google-genai
     # ollama
@@ -209,12 +209,15 @@ with pkgs;
     matplotlib
     seaborn
     altair
+    vegafusion
+    vl-convert-python
     #tkinter
     scikit-learn
     kneed
     umap-learn
     statsmodels
     patsy
+    unidecode
     # torch
  #torchWithCuda
     #torch-bin
